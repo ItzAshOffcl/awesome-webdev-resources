@@ -113,6 +113,7 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 |---------|-------------|
 | [Online Audio Converter](https://online-audio-converter.com/) | Convert audio files to various formats quickly and easily. |
 | [CloudConvert Audio Converter](https://cloudconvert.com/audio-converter) | Convert audio files to various formats quickly and efficiently online. |
+| [SCloudConvert](https://scloudconvert.com) | Free browser-based SoundCloud to MP3 audio converter with no signup and direct downloads. |
 | [MP3 Smaller](https://www.mp3smaller.com/) | Compress MP3 files to reduce their size without losing quality. |
 | [Audio Trimmer](https://audiotrimmer.com/) | Easily trim and cut your audio files online. |
 | [TwistedWave](https://twistedwave.com/online) | An online audio editor for recording, editing, and mastering audio files. |
