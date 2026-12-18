@@ -1051,6 +1051,7 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 | Website | Description |
 |---------|-------------|
 | [UI Verse](https://uiverse.io/) | A community-driven platform offering a wide range of UI components and design inspirations. |
+| [Gelatin UI](https://gelatinui.com/) | Preview React components and add their source to a shadcn project, with free and Pro items available. |
 | [Code My UI](https://codemyui.com/) | A website offering a collection of web development resources, including HTML, CSS, and JavaScript code snippets. |
 | [FreeFrontend](https://freefrontend.com/) | A website offering free HTML, CSS, and JavaScript resources with source code. |
 | [Copy & Paste CSS](https://copy-paste-css.com/) | A website providing a collection of CSS styles for buttons, shadows, color palettes, etc. |
