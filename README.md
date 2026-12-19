@@ -1150,3 +1150,4 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 
 
 <p align="center">Made with ❤  by Ash.</p>
+- [Concrete Calculator Cubic Feet — Concrete Calculator - Cubic Feet | Slab, Footing & Column](https://cubictofeetcalculator.cc/concrete-calculator-cubic-feet/) - Calculate cubic feet of concrete for slabs, footings, columns, steps, and walls. Includes bag counts, cubic yards, waste, and cost estimates
