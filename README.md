@@ -672,6 +672,9 @@ Enjoy! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-F
 | [TinyPNG](https://tinypng.com/) | Compresses PNG and JPEG images to reduce file size without noticeable quality loss. |
 | [Compressor.io](https://compressor.io/) | Compresses JPEG, PNG, GIF, and SVG files while preserving image quality. |
 | [Trimage](https://trimage.org/) | A cross-platform tool to optimize and compress images, focusing on PNG and JPEG formats. |
+| [JPG to PDF](https://jpgtopdf.dev) | Free browser-based JPG to PDF converter with no signup required. |
+| [Compress PDF](https://compresspdf.dev) | Free online PDF compressor to shrink file sizes directly in the browser. |
+| [QR Code Generator](https://qrcodegenerator.dev) | Free browser-based QR code generator for URLs, text, and Wi-Fi links. |
 | [Compress-Or-Die](https://compress-or-die.com/) | Offers powerful compression for JPEG, PNG, and GIF images with advanced settings. |
 | [JPEG Optimizer](https://www.jpeg-optimizer.com/) | Compresses and optimizes JPEG images for reduced file size and faster loading. |
 | [Image Compressor](https://imagecompressor.com/) | Provides easy-to-use tools for compressing and optimizing various image formats. |
